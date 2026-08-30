@@ -1,0 +1,5 @@
+﻿Meal,RecipeName,Food_Category,Calories,Protein_g,Carbohydrates_g,Fat_g,Fiber_g,Target_Calories,Calories_Difference,Recommendation_Score
+Breakfast,Mango Greek Yogurt Cheesecake with Muesli Crumble Recipe,Vegetarian,601.21,20.18,96.82,17.19,9.55,605.28,4.07,0.036
+Lunch,Budhha's Delight Recipe (Thin Rice Noodles With Vegetables),Vegetarian,815.06,29.55,133.06,21.63,15.06,847.39,32.33,0.0365
+Snack,Tamil Nadu Style Vellai Paniyaram Recipe - Semi Sweet Rice & Dal Fritters,Vegetarian,366.35,12.85,56.69,9.61,1.97,363.17,3.18,0.0154
+Dinner,Classic South Indian Rava Idli Recipe,Vegetarian,573.38,21.31,88.37,15.5,7.88,605.28,31.9,0.0393

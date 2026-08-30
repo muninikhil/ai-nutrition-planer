@@ -1,0 +1,38 @@
+{
+    "user": {
+        "name": "Nikhil",
+        "age": 20,
+        "gender": "Male",
+        "height_cm": 156.0,
+        "weight_kg": 54.0
+    },
+    "activity": {
+        "level": "Moderately Active",
+        "multiplier": 1.55
+    },
+    "goal": {
+        "goal": "Muscle Gain"
+    },
+    "food_preference": "Non-Vegetarian",
+    "nonveg_preferences": [
+        "Chicken",
+        "Mutton",
+        "Fish"
+    ],
+    "meals_per_day": 5,
+    "nutrition_targets": {
+        "bmr": 1420.0,
+        "tdee": 2201.0,
+        "daily_calories": 2421.1,
+        "protein_g": 86.4,
+        "carbohydrates_g": 367.56,
+        "fat_g": 67.25,
+        "fiber_g": 33.9
+    },
+    "meal_calorie_targets": {
+        "Breakfast": 605.28,
+        "Lunch": 847.39,
+        "Snack": 363.17,
+        "Dinner": 605.28
+    }
+}

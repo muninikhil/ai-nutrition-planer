@@ -1,0 +1,24 @@
+{
+    "user": "nikhil",
+    "goal": "Muscle Gain",
+    "food_preference": "Non-Vegetarian",
+    "targets": {
+        "calories": 2421.1,
+        "protein_g": 86.4,
+        "carbohydrates_g": 367.56,
+        "fat_g": 67.25
+    },
+    "plan_totals": {
+        "calories": 2356.0,
+        "protein_g": 83.89,
+        "carbohydrates_g": 374.94,
+        "fat_g": 63.93,
+        "fiber_g": 34.46
+    },
+    "differences": {
+        "calories": -65.1,
+        "protein_g": -2.51,
+        "carbohydrates_g": 7.38,
+        "fat_g": -3.32
+    }
+}

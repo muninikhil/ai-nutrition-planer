@@ -1,0 +1,43 @@
+{
+    "user": "Nikhil",
+    "goal": "Muscle Gain",
+    "food_preference": "Non-Vegetarian",
+    "nonveg_preferences": [
+        "Chicken",
+        "Mutton",
+        "Fish"
+    ],
+    "days": 7,
+    "meals_per_day": 5,
+    "meal_slots": [
+        "Breakfast",
+        "Morning Snack",
+        "Lunch",
+        "Evening Snack",
+        "Dinner"
+    ],
+    "total_meals": 35,
+    "unique_recipes": 35,
+    "variety_percentage": 100.0,
+    "daily_targets": {
+        "calories": 2421.1,
+        "protein_g": 86.4,
+        "carbohydrates_g": 367.56,
+        "fat_g": 67.25,
+        "fiber_g": 33.9
+    },
+    "weekly_targets": {
+        "calories": 16947.7,
+        "protein_g": 604.8,
+        "carbohydrates_g": 2572.92,
+        "fat_g": 470.75,
+        "fiber_g": 237.3
+    },
+    "weekly_actual": {
+        "calories": 16301.73,
+        "protein_g": 620.64,
+        "carbohydrates_g": 2201.87,
+        "fat_g": 455.58,
+        "fiber_g": 250.57
+    }
+}
